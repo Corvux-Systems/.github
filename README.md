@@ -29,7 +29,7 @@ Corvux keeps the model, the data, and the inference pipeline inside your perimet
 
 ## Status
 
-> 🛠 Early-stage. Actively building.
+> Actively building.
 
 We're a small team out of Nairobi. Repositories here are a mix of internal tooling, reference deployment configs, and research.
 
