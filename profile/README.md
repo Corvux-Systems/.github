@@ -37,4 +37,4 @@ We're a small team out of Nairobi. Repositories here are a mix of internal tooli
 
 ## Contact.
 
-Reach out via [GitHub Discussions](https://github.com/orgs/Corvux-Systems/discussions) or find us on X — **[@BrianMMwirigi](https://x.com/BrianMMwirigi)**.
+Reach out via [GitHub Discussions](https://github.com/orgs/Corvux-Systems/discussions) or find us on X — **[@Corvux](https://x.com/CorvuxSystems)**.
